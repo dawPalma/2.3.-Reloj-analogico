@@ -1,0 +1,93 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+    overflow: hidden;
+}
+
+.reloj {
+    width: 300px;
+    height: 300px;
+    border: 10px solid #333;
+    border-radius: 50%;
+    position: relative;
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.center-dot {
+    width: 20px;
+    height: 20px;
+    background-color: #333;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+.manecilla-hora, .manecilla-minuto, .manecilla-segundo {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom center;
+    background-color: #333;
+    border-radius: 5px;
+}
+
+.manecilla-hora {
+    width: 8px;
+    height: 80px;
+    margin-left: -4px;
+    transform: rotate(0deg);
+    background-color: #555;
+}
+
+.manecilla-minuto {
+    width: 6px;
+    height: 110px;
+    margin-left: -3px;
+    transform: rotate(0deg);
+    background-color: #444;
+}
+
+.manecilla-segundo {
+    width: 2px;
+    height: 120px;
+    margin-left: -1px;
+    transform: rotate(0deg);
+    background-color: red;
+    z-index: 5;
+}
+
+.number {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #555;
+}
+
+.number-1 { transform: translate(-50%, -50%) rotate(30deg) translateY(-130px); }
+.number-2 { transform: translate(-50%, -50%) rotate(60deg) translateY(-130px); }
+.number-3 { transform: translate(-50%, -50%) rotate(90deg) translateY(-130px); }
+.number-4 { transform: translate(-50%, -50%) rotate(120deg) translateY(-130px); }
+.number-5 { transform: translate(-50%, -50%) rotate(150deg) translateY(-130px); }
+.number-6 { transform: translate(-50%, -50%) rotate(180deg) translateY(-130px); }
+.number-7 { transform: translate(-50%, -50%) rotate(210deg) translateY(-130px); }
+.number-8 { transform: translate(-50%, -50%) rotate(240deg) translateY(-130px); }
+.number-9 { transform: translate(-50%, -50%) rotate(270deg) translateY(-130px); }
+.number-10 { transform: translate(-50%, -50%) rotate(300deg) translateY(-130px); }
+.number-11 { transform: translate(-50%, -50%) rotate(330deg) translateY(-130px); }
+.number-12 { transform: translate(-50%, -50%) rotate(360deg) translateY(-130px); }
+
+.number span {
+    display: block;
+    transform: rotate(-90deg);
+}
